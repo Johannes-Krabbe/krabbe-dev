@@ -162,6 +162,9 @@ const vague = {
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://krabbe.dev',
+	devToolbar: {
+		enabled: false,
+	},
 	redirects: {
 		'/posts/[...slug]': '/[...slug]',
 	},
@@ -174,8 +177,8 @@ export default defineConfig({
 	fonts: [
 		{
 			provider: fontProviders.google(),
-			name: 'Source Serif 4',
-			cssVariable: '--font-source-serif',
+			name: 'Vollkorn',
+			cssVariable: '--font-vollkorn',
 			fallbacks: ['serif'],
 			weights: [400, 700],
 			styles: ['normal', 'italic'],
